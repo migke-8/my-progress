@@ -1,4 +1,4 @@
-# Day 1
+# Day 1 week 0
 This time i started to study a little bit later than yesterday, but
 already got some important information that i forgot with time, like
 the fact that a modem is just a modulation and demodulation tool, which

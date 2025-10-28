@@ -1,23 +1,23 @@
 # Week 0
 ## Goals
-- [ ] learn how the internet works
-- pratice basics of HTML
+- [X] learn how the internet works
+- practice basics of HTML
   - [ ] text elements
   - [ ] images
   - [ ] links
   - [ ] lists
   - [ ] semantic elements
-- pratice basics of CSS
+- practice basics of CSS
   - [ ] selectors
   - [ ] colors
   - [ ] text styling
   - [ ] units
   - [ ] the box model
 ### Optional goals
-- earn SASS
+- learn SASS
   - [ ] syntax
-  - [ ] varables
+  - [ ] variables
   - [ ] values
   - [ ] operators
 ## project
-A basic landing page to be deployed on github pages.
+A basic landing page to be deployed on GitHub pages.
